@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next-Gen To-Do</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for that GitHub-style aesthetic -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="glass-card">
+        <header>
+            <div class="title-area">
+                <span class="badge">TO-DO LIST</span>
+                <h1>Daily Focus</h1>
+            </div>
+            <div class="stats">
+                <span id="progress-text">0%</span>
+            </div>
+        </header>
+
+        <div class="input-wrapper">
+            <input type="text" id="todo-input" placeholder="What's the mission?">
+            <button id="add-btn"><i data-lucide="plus"></i></button>
+        </div>
+
+        <ul id="todo-list">
+            <!-- Items will be injected here -->
+        </ul>
+
+        <footer class="controls">
+            <p><span id="count">0</span> tasks remaining</p>
+            <button id="clear-btn">Clear Completed</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
